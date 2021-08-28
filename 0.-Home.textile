@@ -1,5 +1,7 @@
 h1. Home
 
+!https://direct.rhapsody.com/imageserver/images/alb.224316504/500x500.jpg!
+
 Esta wiki esta dedicada a ser un breve repaso de cada clase del juego siendo conciso y claro.
 Ademas de eso, en el futuro voy a poner ejemplos de clases y usos xd.
 
